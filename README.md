@@ -1,2 +1,0 @@
-# SMP-FC
-Club deportivo
